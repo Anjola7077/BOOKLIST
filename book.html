@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="bookContainerA">
+    <h3>Book Management Application</h3>
+    <p id="warning" style="color: red; display: none;">PLEASE ADD A BOOK AND AUTHOR</p>
+    <input type="text" id="addBook">
+       <input type="text" id="addAuthor" placeholder="Add author name">
+    <button onclick="addBook()" style="background-color: blue;">Add Book</button>
+    <select name="bookOrder" id="bookOrder">
+        <option value="asc">Ascending</option>
+        <option value="desc">Descending</option>
+    </select>
+    <button onclick="sortBooks()" style="background-color: grey;">Sort</button>
+    <input type="text" id="searchByname" placeholder="Search by name">
+    <button onclick="searchItem()" style="background-color: blue;">Search</button>
+    <input type="text" id="searchByauthor" placeholder="Search by author">
+    <button onclick="searchAuthor()" style="background-color: blue;">Search</button>
+    <br><br>
+    <input type="text" id="filterByindex" placeholder="Filter by index">
+    <button onclick="filterByindex()" style="background-color: goldenrod;">Filter</button>
+    <select name="filter" id="filterByletter">
+        <option value="all">All</option>
+        <option value="startsWithA">Starts with A</option>
+        <option value="startsWithB">Starts with B</option>
+        <option value="startsWithC">Starts with C</option>
+    </select>
+    <button onclick="filterByletter()" style="background-color: blueviolet;">Filter by Letter</button>
+    <button onclick="resetFilter()" style="background-color: orangered;">Reset all filters</button>
+    </div>
+    <div id="bookList"></div>
+    <script src="script.js"></script>
+</body>
+</html>
